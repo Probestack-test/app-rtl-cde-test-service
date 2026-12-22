@@ -1,0 +1,23 @@
+openapi: 3.0.3
+info:
+  title: test service
+  version: 1.0.0
+servers:
+- url: /test
+paths:
+  /items:
+    get:
+      operationId: listItems
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                items:
+                  type: string
+                type: array
+          description: Items retrieved
+      summary: List items
+      x-accepts: application/json
+components:
+  schemas: {}
